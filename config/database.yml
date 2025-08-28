@@ -1,0 +1,22 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  pool: 5
+  username:  <%= ENV.fetch("POSTGRES_USER", "postgres") %>
+  password: <%= ENV.fetch("POSTGRES_PASSWORD", "") %>
+  host: localhost
+  port: 5432
+development:
+  <<: *default
+  database: vista_blog_development
+
+test:
+  <<: *default
+  database: vista_blog_test
+
+production:
+  <<: *default
+  database: vista_blog_production
+  username: <%= ENV["PRO_POSTGRES_USER"] %>
+  password: <%= ENV["PRO_POSTGRES_PASSWORD"] %>
+  host: <%= ENV["PRO_POSTGRES_HOST"] %>
