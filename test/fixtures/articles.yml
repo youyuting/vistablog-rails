@@ -1,0 +1,24 @@
+one:
+  title: "First Article"
+  date: <%= Date.today %>
+  location: "Paris"
+
+two:
+  title: "Second Article"
+  date: <%= Date.yesterday %>
+  location: "London"
+
+three:
+  title: "Third Article"
+  date: <%= 2.days.ago.to_date %>
+  location: "Berlin"
+
+four:
+  title: "Fourth Article"
+  date: <%= 3.days.ago.to_date %>
+  location: "Rome"
+
+five:
+  title: "Fifth Article"
+  date: <%= 4.days.ago.to_date %>
+  location: "New York"
