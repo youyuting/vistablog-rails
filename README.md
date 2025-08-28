@@ -6,15 +6,15 @@ application up and running.
 Things you may want to cover:
 
 * Ruby version
-
+    ruby 3.3.5
 * System dependencies
 
 * Configuration
 
 * Database creation
-
+    docker compose up -d
 * Database initialization
-
+    bin/rails db:migrate
 * How to run the test suite
 
 * Services (job queues, cache servers, search engines, etc.)
