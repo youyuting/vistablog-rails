@@ -3,9 +3,8 @@ class ArticlesController < ApplicationController
 
   # GET /articles
   def index
-    @articles = Article.all
-
-    render json: @articles
+  @articles = Article.all
+  render json: @articles.as_json(methods: [ :content ])
   end
 
   # GET /articles/1

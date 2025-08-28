@@ -1,5 +1,5 @@
 class Content < ApplicationRecord
   belongs_to :article
 
-  enum :content_type, { Text: 0, Image: 1, Video: 2 }
+  enum :content_type, { text: 0, image: 1, video: 2 }
 end
