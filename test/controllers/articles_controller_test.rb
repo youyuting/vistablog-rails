@@ -12,7 +12,7 @@ class ArticlesControllerTest < ActionDispatch::IntegrationTest
 
   test "should create article" do
     assert_difference("Article.count") do
-      post articles_url, params: { article: { title: "New Article", date: Date.today, location: "New Location" } }, as: :json
+      post articles_url, params: { article: { title: "New Article", date: Date.today, location: "New Location", image: "new_article.jpg" } }, as: :json
     end
 
     assert_response :created

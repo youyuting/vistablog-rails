@@ -2,23 +2,28 @@ one:
   title: "First Article"
   date: <%= Date.today %>
   location: "Paris"
+  image: "article1.jpg"
 
 two:
   title: "Second Article"
   date: <%= Date.yesterday %>
   location: "London"
+  image: "article2.jpg"
 
 three:
   title: "Third Article"
   date: <%= 2.days.ago.to_date %>
   location: "Berlin"
+  image: "article3.jpg"
 
 four:
   title: "Fourth Article"
   date: <%= 3.days.ago.to_date %>
   location: "Rome"
+  image: "article4.jpg"
 
 five:
   title: "Fifth Article"
   date: <%= 4.days.ago.to_date %>
   location: "New York"
+  image: "article5.jpg"
