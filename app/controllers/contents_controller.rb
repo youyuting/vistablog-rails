@@ -46,6 +46,6 @@ class ContentsController < ApplicationController
 
     # Only allow a list of trusted parameters through.
     def content_params
-      params.expect(content: [ :order, :content_type, :body, :article_id ])
+      params.expect(content: [ :order, :content_type, :body, :article_id, :image_src ])
     end
 end

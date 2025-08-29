@@ -1,59 +1,59 @@
 one:
-  order: 1
-  content_type: 1        # 假设有 test/fixtures/content_types.yml 里有 one
+  image_src: "Fake image is here"
+  content_type: 1      
   body: "This is the first content body."
-  article: one             # 假设有 test/fixtures/articles.yml 里有 one
+  article: one
 
 two:
-  order: 2
+  image_src: "Fake image is here"
   content_type: 1
   body: "This is the second content body."
   article: one
 
 three:
-  order: 3
+  image_src: "Fake image is here"
   content_type: 1
   body: "This is the third content body."
   article: two
 
 four:
-  order: 4
+  image_src: ""
   content_type: 0
   body: "This is the fourth content body."
   article: two
 
 five:
-  order: 5
+  image_src: ""
   content_type: 0
   body: "This is the fifth content body."
   article: three
 
 six:
-  order: 6
+  image_src: ""
   content_type: 0
   body: "This is the sixth content body."
   article: three
 
 seven:
-  order: 7
+  image_src: ""
   content_type: 0
   body: "This is the seventh content body."
   article: four
 
 eight:
-  order: 8
-  content_type: two
+  image_src: "Fake video is here"
+  content_type: 2
   body: "This is the eighth content body."
   article: four
 
 nine:
-  order: 9
+  image_src: "Fake image is here"
   content_type: 1
   body: "This is the ninth content body."
   article: five
 
 ten:
-  order: 10
+  image_src: "Fake image is here"
   content_type: 1
   body: "This is the tenth content body."
   article: five

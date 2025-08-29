@@ -12,7 +12,7 @@ class ContentsControllerTest < ActionDispatch::IntegrationTest
 
   test "should create content" do
     assert_difference("Content.count") do
-      post contents_url, params: { content: { order: 11, content_type: 1, body: "This is a new content body.", article_id: articles(:one).id } }, as: :json
+      post contents_url, params: { content: { image_src: "Fake image here", content_type: 1, body: "This is a new content body.", article_id: articles(:one).id } }, as: :json
     end
 
     assert_response :created
@@ -24,7 +24,7 @@ class ContentsControllerTest < ActionDispatch::IntegrationTest
   end
 
   test "should update content" do
-    patch content_url(@content), params: { content: { order: 12, content_type: 1, body: "This is an updated content body.", article_id: articles(:one).id } }, as: :json
+    patch content_url(@content), params: { content: { image_src: "Fake image is here", content_type: 1, body: "This is an updated content body.", article_id: articles(:one).id } }, as: :json
     assert_response :success
   end
 

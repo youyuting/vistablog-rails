@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2025_08_28_210902) do
+ActiveRecord::Schema[8.0].define(version: 2025_08_29_055016) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -24,12 +24,12 @@ ActiveRecord::Schema[8.0].define(version: 2025_08_28_210902) do
   end
 
   create_table "contents", force: :cascade do |t|
-    t.integer "order"
     t.integer "content_type"
     t.text "body"
     t.bigint "article_id", null: false
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.string "image_src"
     t.index ["article_id"], name: "index_contents_on_article_id"
   end
 

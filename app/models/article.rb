@@ -1,13 +1,15 @@
 class Article < ApplicationRecord
   has_many :contents, dependent: :delete_all
+  validates :title, presence: true
+  validates :title, length: { minimum: 5,  maximum: 30 }
 
   def content
     # todo
     self.contents.order(:created_at).map do |content|
         {
-        type: content.content_type, # 如果有 content_type 关联可改为 content.content_type.name
+        type: content.content_type,
         content: content.body,
-        order: content.order
+        src: content.image_src
         }
     end
   end
