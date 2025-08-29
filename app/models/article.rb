@@ -1,7 +1,7 @@
 class Article < ApplicationRecord
   has_many :contents, dependent: :delete_all
   validates :title, presence: true
-  validates :title, length: { minimum: 5,  maximum: 30 }
+  validates :title, length: { minimum: 5,  maximum: 80 }
 
   def content
     # todo
